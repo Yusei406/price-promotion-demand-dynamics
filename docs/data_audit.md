@@ -1,5 +1,27 @@
 # Data audit and source decision
 
+## Expanded scope
+
+The expanded pipeline audits eight Dominick's movement files and nine candidate types, with bar soap/body wash separated from the same source file. Metadata inclusion uses `extensions/v2/scope.py`; source files are not treated as homogeneous types. Seven candidates pass the main event-support gate; shampoo and body wash remain supplementary. Household crosswalks are separate and are not exact UPC correspondences across retailers.
+
+| Type code | Included metadata UPCs | Selected movement rows | Transacted UPCs | Source weeks |
+|---|---:|---:|---:|---|
+| bar | 179 | 1,954,248 | 179 | 122–399 |
+| body | 45 | 223,474 | 45 | 122–399 |
+| did | 276 | 3,651,231 | 276 | 1–399 |
+| fsf | 194 | 2,682,627 | 194 | 1–399 |
+| lnd | 582 | 6,742,910 | 581 | 1–399 |
+| ptw | 164 | 1,847,017 | 164 | 1–399 |
+| sha | 523 | 3,651,394 | 523 | 128–399 |
+| tpa | 608 | 6,310,896 | 608 | 1–399 |
+| tti | 123 | 1,571,829 | 123 | 1–399 |
+
+Metadata registration is not event eligibility. `lnd`, `tti`, `did`, `fsf`, `ptw`, `sha`, `tpa`, `bar`, `body` denote laundry detergent, toilet paper, dish detergent, fabric softener, paper towels, shampoo, toothpaste, bar soap and body wash. The shorter shampoo/soap source periods motivate a common-period sensitivity check. Per-source and per-type audit tables include unmatched metadata, quantity/quality flags and zero-price counts; key uniqueness is checked before panel construction.
+
+The revised household laundry scope excludes specialty laundry products; revised toilet paper excludes wipes, facial tissue and napkins. Household paper towels remain a mixed towels-and-holders type and cannot be treated as exact corroboration for the store category. The original broad classifications and their audit remain documented below as the initial version.
+
+## Initial source audit and design transition
+
 ## The initial household source was inadequate for RQ1
 
 The downloaded completejourney files contain 1,469,307 transaction lines, 2,469 households, 457 store IDs, 68,509 transacted products, 92,331 metadata products and 20,940,529 promotion records. Transaction fields are complete and transaction keys unique. Metadata are missing for 4,836 lines. Missing package size affects 30,586 metadata rows; physical-volume comparisons would need additional parsing and validation.

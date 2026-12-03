@@ -1,0 +1,51 @@
+{
+  "primary": [
+    {
+      "category": "lnd",
+      "events": 2969,
+      "reproduced": true
+    },
+    {
+      "category": "tti",
+      "events": 3154,
+      "reproduced": true
+    },
+    {
+      "category": "did",
+      "events": 2331,
+      "reproduced": true
+    },
+    {
+      "category": "fsf",
+      "events": 2857,
+      "reproduced": true
+    },
+    {
+      "category": "ptw",
+      "events": 3413,
+      "reproduced": true
+    },
+    {
+      "category": "sha",
+      "events": 20,
+      "reproduced": true
+    },
+    {
+      "category": "tpa",
+      "events": 2565,
+      "reproduced": true
+    },
+    {
+      "category": "bar",
+      "events": 2402,
+      "reproduced": true
+    },
+    {
+      "category": "body",
+      "events": 45,
+      "reproduced": true
+    }
+  ],
+  "published_laundry_matches": true,
+  "scope": "Recomputation from saved panels in restored environment; not independent raw-to-result replication"
+}

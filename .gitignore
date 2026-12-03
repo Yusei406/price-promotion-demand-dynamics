@@ -8,3 +8,27 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+
+# Expanded analysis publishes consolidated aggregates; individual model files are regenerated.
+/results/extension_v2/tables/*
+!/results/extension_v2/tables/primary_corrected.csv
+!/results/extension_v2/tables/household_primary_corrected.csv
+!/results/extension_v2/tables/main_coverage.csv
+!/results/extension_v2/tables/scope_audit.csv
+!/results/extension_v2/tables/selection_funnels.csv
+!/results/extension_v2/tables/all_extension_effects.csv
+!/results/extension_v2/tables/main_dynamic.csv
+!/results/extension_v2/tables/main_covariances.json
+!/results/extension_v2/tables/normalized_effects.csv
+!/results/extension_v2/tables/all_extra_sensitivities.csv
+!/results/extension_v2/tables/stability.csv
+!/results/extension_v2/tables/zero_coverage.csv
+!/results/extension_v2/tables/household_effects.csv
+!/results/extension_v2/tables/household_coverage.csv
+!/results/extension_v2/tables/household_curves.csv
+!/results/extension_v2/tables/category_diagnostics.csv
+!/results/extension_v2/tables/category_coverage.csv
+!/results/extension_v2/tables/source_audits.json
+!/results/extension_v2/tables/completion.json
+!/results/extension_v2/tables/reproduction_checks.json
+!/results/extension_v2/tables/design_freeze.json

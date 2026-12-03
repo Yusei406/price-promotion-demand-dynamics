@@ -8,3 +8,4 @@ matplotlib==3.10.8
 linearmodels==7.1
 pytest==9.0.2
 PyYAML==6.0.3
+statsmodels==0.15.0

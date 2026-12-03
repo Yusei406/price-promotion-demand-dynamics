@@ -1,0 +1,10 @@
+category,purchase_lines,households,products,category_days,eligible_56day_starts,late_starts,no_return_within56,prior_gap_available,mixed_household_scope
+lnd,4851,1292,203,4696,3998,698,1847,1536,False
+tti,7534,1514,102,7412,6262,1150,2086,3105,False
+did,3619,1168,144,3332,2820,512,1645,788,False
+fsf,2152,776,108,1992,1690,302,1014,452,False
+ptw,6139,1284,90,5834,4926,908,1770,2371,True
+sha,3134,970,484,2637,2247,390,1348,576,False
+tpa,2863,993,267,2519,2149,370,1380,485,False
+bar,1563,681,124,1449,1248,201,886,200,False
+body,1441,556,174,1261,1064,197,690,225,False

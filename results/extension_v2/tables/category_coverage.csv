@@ -1,0 +1,8 @@
+category,eligible_unique_paths,complete_fixed_assortment_paths,definition
+bar,2394,1713,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation
+did,2327,548,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation
+fsf,2857,829,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation
+lnd,2969,703,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation
+ptw,3412,1334,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation
+tpa,2561,1102,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation
+tti,3129,1614,Store-specific UPC universe fixed using >=10 valid quantity records in prior13 weeks; require complete quantity follow-up for entire universe; no zero imputation

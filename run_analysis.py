@@ -41,7 +41,7 @@ def main():
         print("Household-only RQ1 decision:", decision["status"])
         return
     print(
-        "Household-only RQ1 is not estimated. Proceeding with the separately approved store-data design."
+        "Household-only RQ1 is not estimated. Proceeding with the separately specified store-data design."
     )
     for category in ["lnd", "tti"]:
         build_store_panel(root, category)

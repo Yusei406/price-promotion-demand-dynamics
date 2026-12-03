@@ -1,71 +1,69 @@
 # Do Price Promotions Generate Incremental Demand or Shift Purchases Forward?
 
-**When a promotion raises sales today, how much of that increase is offset by lower sales later?**
+**When a promotion raises sales today, is that increase offset by lower sales later?**
 
-This project follows sales through eight weeks after a price promotion and examines whether households buy more at once or wait longer before buying again. It uses Dominick's store sales records for the main analysis and a separate completejourney household dataset for purchase behavior.
+This study follows promotions through eight subsequent weeks across **seven types of daily consumables**, then examines purchase quantity and timing in a separate household dataset. The goal is to distinguish an immediate sales lift from a cumulative change in recorded purchases.
 
-**The evidence is mixed:** detergent sales rise during the selected promotions and partly decline afterward, but that decline is sensitive to the analysis definition. The study does not establish how much of the initial increase is caused by stockpiling.
+**Sales rise during promotions in all seven types. Clear post-promotion declines are not established.** Five types retain a positive cumulative difference after correcting for multiple comparisons. These are observational associations for selected promotion episodes, not proof of increased consumption or a causal estimate of stockpiling.
 
-[日本語の要約](docs/summary_ja.md) · [Full research report](docs/research_report.md) · [Code guide](docs/code_guide.md)
+[日本語の要約](docs/summary_ja.md) · [Research report](docs/research_report.md) · [Methods](docs/methodology.md) · [Code guide](docs/code_guide.md)
 
-## Key findings
+## Main results
 
-Dominick's scanner data provide 2,969 matched laundry-detergent events and 3,200 bathroom-tissue events. Each comparison uses the same product in other stores during the same weeks, matched on earlier demand and adjusted for the pre-sale difference.
+The main sample contains **19,691 store–product promotion events**, spanning 528 UPCs across seven product types. Comparisons use the same product in other stores during the same calendar weeks, matched on earlier sales and adjusted for pre-promotion differences. Events can share products, stores and comparison observations; they are not independent experiments.
 
-| Mean adjusted difference per store-product event | Laundry detergent | Bathroom tissue |
-|---|---:|---:|
-| During the sale, S | +5.07 packages [3.40, 6.74] | +67.87 [26.62, 109.12] |
-| Following 8 weeks, P(8) | −1.91 [−4.09, +0.27] | +7.72 [−2.26, +17.71] |
-| Sale through week +8, C(8) | +3.16 [+0.39, +5.93] | +75.59 [+32.08, +119.11] |
+| Product type | During sale S | Following 8 weeks P(8) | Cumulative C(8) |
+|---|---:|---:|---:|
+| Laundry detergent | +5.07 [+3.40, +6.74] | -1.91 [-4.09, +0.27] | +3.16 [+0.39, +5.93] |
+| Toilet paper | +68.81 [+27.00, +110.62] | +7.70 [-2.44, +17.84] | +76.51 [+32.40, +120.63] |
+| Dish detergent | +10.47 [+5.24, +15.70] | -0.38 [-2.59, +1.84] | +10.09 [+3.86, +16.33] |
+| Fabric softener | +4.45 [+3.01, +5.89] | -1.07 [-2.69, +0.54] | +3.38 [+1.58, +5.17] |
+| Paper towels | +28.91 [+22.30, +35.52] | -10.20 [-29.71, +9.31] | +18.71 [-2.70, +40.11] |
+| Toothpaste | +4.04 [+2.81, +5.28] | +1.53 [-0.14, +3.20] | +5.57 [+3.27, +7.87] |
+| Bar soap | +4.52 [+3.09, +5.96] | +0.18 [-1.36, +1.73] | +4.71 [+2.13, +7.28] |
 
-One event is a promotion for one product in one store. Each estimate is the difference from comparison stores, adjusted for the sales difference before the promotion. Brackets are 95% confidence intervals clustered by product, allowing events involving the same product to be correlated. Package sizes differ, so quantities should be interpreted within each category.
+Numbers are mean adjusted packages per promotion event; brackets are **pointwise 95% UPC-cluster confidence intervals**. Package sizes differ, so raw quantities should not be compared across product types.
 
-![Cumulative adjusted sales differences](results/figures/cumulative_effects.png)
+- **Immediate lift:** all seven S estimates remain positive at a 5% significance threshold after Holm correction across the 21 primary tests (S, P8 and C8 for seven types).
+- **Cumulative lift:** toilet paper, dish detergent, fabric softener, toothpaste and bar soap retain positive C8 estimates after correction. Laundry detergent's unadjusted C8 interval excludes zero, but its adjusted p-value is 0.232. Paper towels are also inconclusive.
+- **Post-promotion decline:** every P8 interval includes zero. This is insufficient evidence for a consistent offset, not evidence that timing shifts never occur.
+- **Design concern:** dish detergent shows a pre-promotion trend diagnostic p-value of 0.024. Its positive cumulative estimate should not be given a strong causal interpretation.
 
-- **Laundry detergent:** the post-sale decline offsets 37.7% of the during-sale increase in the main specification, with a wide 95% interval of −7.3% to 82.7%. The post-sale decline changes sign with a 20% discount threshold and a 26-week reference-price window. It is not a robust stockpiling estimate.
-- **Revenue is a different outcome:** detergent's implied sales-dollar difference falls from +$19.77 during the sale to +$3.40 through week +8; the latter interval is [−$11.78, +$18.57]. Neither number measures profit or ROI.
-- **Households provide mixed evidence:** in separate completejourney data, bathroom-tissue purchases on discount are followed by a 3.27-day longer wait [2.08, 4.46], measured over a maximum of 56 days. Same-household, same-product quantity increases are imprecise for both categories. These data do not directly measure inventories.
-- **Product lift is not category expansion:** a secondary observed-category analysis has wide intervals spanning zero for cumulative demand in both categories. Brand switching and market-wide expansion remain unresolved.
+![Promotion dynamics across seven product types](results/extension_v2/figures/comparison.png)
 
-## Why two datasets?
+For cross-type comparison, this figure divides each event's contrast by its earlier weekly sales, then averages events. Its unit is **weeks of baseline sales**, not a sales growth rate. These normalized estimates and intervals differ from the raw-package table above. Intervals remain pointwise, not simultaneous.
 
-Store records show how total observed sales change around a promotion. Household records show how individual purchasers change the quantity and timing of their purchases. These are complementary questions: an aggregate sales dip alone does not establish household stockpiling.
+## Household evidence and interpretation
 
-| Source | Analytical role | Downloaded scope |
-|---|---|---|
-| [Dominick's, Kilts Center](https://www.chicagobooth.edu/research/kilts/research-data/dominicks) | Compare sales during and after promotions | 6,742,910 detergent rows; 1,627,284 tissue rows; 93 stores; 399 source weeks |
-| [completejourney 1.1.1](https://bradleyboehmke.github.io/completejourney/) | Compare purchase quantity and timing within households | 1,469,307 purchase lines; 2,469 households; processed one-year slice |
+In the separate completejourney data, discounted toilet-paper purchases are followed by a **3.34-day longer restricted waiting time** [2.09, 4.59]. This survives Holm correction across 18 household quantity/timing comparisons. Several other nominal associations do not survive correction. The paper-towel quantity association survives, but that household classification also includes holders, limiting interpretation.
 
-**The datasets are analyzed separately.** They concern different retailers and periods; no households, products or dates are linked between them. Household findings help assess whether behavior is consistent with purchase timing shifts, but cannot explain a numerical share of the store-level sales increase.
+The two sources are **analyzed separately, never linked by household, product or date**. They concern different retailers and periods. Household timing is consistent with some purchase shifting, but does not identify the fraction of store sales caused by inventories. Neither source measures household consumption directly.
 
-The original household-only design failed a feasibility audit: 90.5% of observed candidate store-product-week price observations came from just one purchasing household. Only two isolated events met the main observation requirements. The primary source was changed before estimating store demand effects; the failed feasibility screen is retained in [the data audit](docs/data_audit.md).
+## Data and scope
 
-completejourney is a processed shopping representation with dates assigned to 2017 by its preparation script, not independently verified, unmodified 2017 transactions. Source files and record-level intermediates are excluded from this repository. [Provenance, price definitions and use conditions](data/README.md).
+- **Dominick's / Kilts Center:** historical store–UPC–week movement files. Nine candidate types were audited; seven meet the main support rule of at least 100 matched events, 30 UPCs and 20 stores. Shampoo (20 events, seven UPCs) and body wash (45 events, seven UPCs) remain supplementary.
+- **completejourney 1.1.1:** 1,469,307 purchase lines from 2,469 households. It is a processed representation with dates reassigned to 2017, not independently verified, unmodified 2017 transactions.
+- **Scope definitions:** name-confirmed shampoo, softeners excluding starch/stain treatments, dry toilet paper, and separate bar/body wash definitions avoid treating broad source file names as exact product types. Household paper towels cannot be cleanly separated from holders.
 
-## Analytical approach
+The household-only store-event design failed a price-coverage audit. Store records therefore supply the primary dynamic analysis, while household records describe purchaser behavior. [Data audit](docs/data_audit.md) · [Source definitions and terms](data/README.md).
 
-1. **Identify observable promotions.** The main definition is a price reduction of at least 10% against a backward-looking reference: the 90th percentile of prices in the previous 13 weeks, with at least ten valid observations. Retain 1–4-week sales with four nonsale weeks before and eight afterward. Unknown prices remain unknown.
-2. **Construct a comparison.** For each event, select 3–5 stores selling the same product without a sale in the same weeks. Match on sales in weeks −12 through −5, then adjust the treated–comparison difference by its average in the four pre-sale weeks.
-3. **Separate immediate and cumulative outcomes.** Calculate during-sale change S, post-sale change P(H), and cumulative change C(H) = S + P(H). Confidence intervals incorporate covariance across weeks and clustering by product.
-4. **Examine household behavior separately.** Use household or household–product fixed effects, week effects and coupon controls to compare purchase quantities and subsequent purchasing. Waiting time is capped at 56 days; purchases without a subsequent recorded purchase remain in the analysis.
+## Method and robustness
 
-The reported estimates are adjusted associations. The [methodology](docs/methodology.md) explains the identifying assumptions, inference and sample selection; the [code guide](docs/code_guide.md) maps each step to its implementation.
+A sale is a 10% or larger reduction from the prior 13-calendar-week 90th-percentile price, using at least ten observations and no future prices. Bounded 1–4-week episodes have four nonsale pre-weeks and eight nonsale follow-up weeks. Matched event contrasts yield S, P(H) and C(H)=S+P(H), with full covariance for cumulative intervals. This is a recurring-event comparison, not standard one-time-treatment DiD.
 
-## Robustness
+**All nine candidates have a common grid of nine specifications (81 combinations):** main, 5%/20% thresholds, alternative reference prices, repeated sales, a four-week window, placebo dates, and zero-preserving follow-up. Further checks vary event weights, pre-sale volume, common observation period, coupon tags and clustering; omit each UPC; and examine fixed pre-event assortments. [Full results catalog](results/README.md).
 
-Checks vary the discount threshold, reference price, follow-up period, overlapping sales and pre-sale volume. They also examine pretrends, pseudo-events in nonsale periods, explicit coupon tags, alternative clustering, and estimates excluding each product in turn.
+A key limitation is that zero-sales weeks have unobserved prices. Main complete-price windows consequently select positive-sales observations. The alternative preserves recorded zero quantities but permits subsequent promotions and uses different comparison paths. It is a different follow-up contrast, not a clean correction for missing-price bias. For example, laundry's P8 changes from −1.91 to +3.27 under that alternative. A universal offset percentage is not supported.
 
-**The post-sale decline is not stable across definitions.** For detergent, it changes sign with a 20% discount threshold and a 26-week reference-price window. Some alternative specifications also show pretrend concerns. All results, including checks that weaken the interpretation, are retained in the [research report](docs/research_report.md) and [results tables](results/README.md).
+## Business implications and limits
 
-## Interpretation and limits
+Evaluate **during-sale quantities, subsequent quantities, cumulative quantities and sales dollars separately**, over an explicit horizon and by product type. Do not assume either that every sales spike is durable new demand or that it merely borrows from future purchases. The data do not justify a universal correction factor, an optimal discount or a profit/ROI estimate.
 
-Track during-sale units, post-sale units, cumulative units and sales dollars separately. The findings do not justify an optimal discount, a universal offset percentage, or a claim that consumption increased.
-
-Promotions are endogenous; displays and advertising are not separately observed in the selected store files. Requiring observed prices selects positive-sales windows, so estimates do not represent all products or all promotions. Matching and nonsignificant pre-tests do not establish causality. The household analysis conditions on purchase and cannot observe shopping elsewhere or household inventory. Only two storable categories were analyzed; no perishability effect is estimated.
+Promotions are not randomly assigned. Unobserved displays, advertising, local demand, stockouts, assortment and other-retailer shopping remain possible explanations. More product types improve breadth within these historical daily-consumable records; they do not solve causal identification or establish generalizability to all retail markets.
 
 ## Reproduce
 
-Python 3.12 was used. Allow several GB of memory and disk space. The first run downloads about 95 MB of source files; extracted and intermediate data are larger.
+Python 3.12 was used. Allow roughly 8 GB of RAM and several GB of free disk. The pinned original and extension downloads total about 255 MB; processing is larger. Source access is subject to provider terms.
 
 ```bash
 git clone https://github.com/Yusei406/price-promotion-demand-dynamics.git
@@ -73,29 +71,18 @@ cd price-promotion-demand-dynamics
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python run_analysis.py --download --robustness
+python run_extension.py --download
 python -m pytest
 ```
 
-After downloading, `python run_analysis.py` regenerates audits, both main analyses, the category check and primary figures. `--robustness` recomputes sensitivity tables. `--audit-only` reproduces the original household-source gate. Missing files, hash mismatches and insufficient primary support fail explicitly. [The manifest](data/source_manifest.json) records URLs, retrieval date and SHA-256 hashes. There is no need for R.
+After inputs exist, `python run_extension.py` recomputes the expanded study, checks and figure. It verifies source checksums and rebuilds derived extension outputs, avoiding stale cached estimates. No R installation is needed. [Validation](docs/validation.md) describes what was actually checked.
 
-## Navigate the repository
+`python run_analysis.py --download --robustness` reproduces the **initial two-type version**, retained for comparison. Its outputs in `results/tables` and `results/figures` are historical; current results are in `results/extension_v2`. The expansion also tightens classifications, so not all revised estimates equal their initial counterparts.
 
-| Task | Start here |
-|---|---|
-| Run the pipeline | [run_analysis.py](run_analysis.py) |
-| Understand or modify the implementation | [Code guide](docs/code_guide.md), [src/](src/) |
-| Review assumptions and evidence | [Methodology](docs/methodology.md), [research report](docs/research_report.md) |
-| Inspect outputs and validation | [Results guide](results/README.md), [validation record](docs/validation.md), [tests/](tests/) |
-
-The validation record documents 13 passing tests and agreement across 48 CSV tables after recomputing from the same source files in a fresh directory. Computational reproducibility does not resolve the observational design's identification limits.
-
-## References
+## References and data acknowledgment
 
 - Hendel & Nevo (2006), *Sales and Consumer Inventory*, RAND Journal of Economics. [DOI](https://doi.org/10.1111/j.1756-2171.2006.tb00030.x)
 - Hendel & Nevo (2003), *The Post-Promotion Dip Puzzle*, Quantitative Marketing and Economics. [DOI](https://doi.org/10.1023/B:QMEC.0000004844.32036.5a)
 - Hendel & Nevo (2006), *Measuring the Implications of Sales and Consumer Inventory Behavior*, Econometrica. [DOI](https://doi.org/10.1111/j.1468-0262.2006.00721.x)
 
-We acknowledge the **James M. Kilts Center, University of Chicago Booth School of Business**, for the Dominick's data, and dunnhumby/84.51° and the completejourney maintainers for the household resource. [Literature review](docs/literature.md). [日本語の要約](docs/summary_ja.md).
-
-Executed analyses and tests are recorded in [validation](docs/validation.md). The MIT license covers original code, not third-party data.
+We acknowledge the **James M. Kilts Center for Marketing at the University of Chicago Booth School of Business**, and dunnhumby/84.51° and the completejourney maintainers. [Literature review](docs/literature.md). The MIT license covers original code; source data have separate terms. Raw data and keyed intermediate records are not redistributed.

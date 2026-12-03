@@ -1,0 +1,10 @@
+bounded_runs,length_and_calendar,price_window,isolated_window,pre_history,matched_events,n_events,products,stores,main_eligible,category,specification
+79234,71779,43999,13941,13933,2969,2969,141,86,True,lnd,main
+53123,49637,34341,8672,8633,3154,3154,46,88,True,tti,main
+50769,45642,28763,12899,12893,2331,2331,83,88,True,did,main
+39666,35003,23406,8755,8737,2857,2857,74,86,True,fsf,main
+39556,36439,26823,9167,9156,3413,3413,38,85,True,ptw,main
+13552,12800,2583,1390,1388,20,20,7,16,False,sha,main
+93801,90731,42822,17662,17610,2565,2565,89,86,True,tpa,main
+23382,20543,14275,7186,7186,2402,2402,57,85,True,bar,main
+1681,1520,677,438,438,45,45,7,26,False,body,main

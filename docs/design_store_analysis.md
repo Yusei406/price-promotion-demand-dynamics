@@ -1,3 +1,5 @@
+> Historical initial two-type design. Current expanded definitions and multiplicity rules are documented in [methodology.md](methodology.md) and `extensions/v2/specification.json`.
+
 # Store analysis design — fixed before demand effects are inspected
 
 2026-12-04. The household-only RQ1 feasibility gate failed. The user approved two separate datasets. Dominick's store data are the primary source for RQ1; completejourney is a separate, processed household sample for RQ2. No rows or identifiers are linked across sources.

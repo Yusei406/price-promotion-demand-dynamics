@@ -1,0 +1,13 @@
+{
+  "date_jst": "2026-12-04",
+  "phase": "configuration_snapshot_for_execution",
+  "sha256": {
+    "scope.py": "ead24d96ab0192a2362e01d63c5695e6ed093c7b5e6e85f9ab46cc2f3ad6df71",
+    "specification.json": "a6899aa98c05feedb784a0a4763966da06a6358c36c258a6cd0d65e79c5fe1a6"
+  },
+  "release_note": "Source formatting was standardized after execution; abstract syntax trees of all executed extension modules match the release source.",
+  "release_sha256": {
+    "scope.py": "8365156e377831fc8a7dd098bf4c7f4d5fd2141bf7cc4d924fb7e58c166a28bf",
+    "specification.json": "a6899aa98c05feedb784a0a4763966da06a6358c36c258a6cd0d65e79c5fe1a6"
+  }
+}

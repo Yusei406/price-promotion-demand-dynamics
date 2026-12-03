@@ -1,0 +1,90 @@
+{
+  "source_audit_did": {
+    "source": "did",
+    "rows": 3838182,
+    "unmatched_metadata": 0,
+    "invalid_quality": 80308,
+    "zero_units": 1654226,
+    "positive_units_missing_price": 374,
+    "raw_units": 23017248.0,
+    "selected_rows": 3651231,
+    "selected_units": 22058380.0
+  },
+  "source_audit_fsf": {
+    "source": "fsf",
+    "rows": 4122487,
+    "unmatched_metadata": 0,
+    "invalid_quality": 71860,
+    "zero_units": 1825467,
+    "positive_units_missing_price": 408,
+    "raw_units": 18048533.0,
+    "selected_rows": 2682627,
+    "selected_units": 13500829.0
+  },
+  "source_audit_lnd": {
+    "source": "lnd",
+    "rows": 6742910,
+    "unmatched_metadata": 0,
+    "invalid_quality": 126770,
+    "zero_units": 3439193,
+    "positive_units_missing_price": 543,
+    "raw_units": 31302623.0,
+    "selected_rows": 6742910,
+    "selected_units": 31302623.0
+  },
+  "source_audit_ptw": {
+    "source": "ptw",
+    "rows": 1847017,
+    "unmatched_metadata": 0,
+    "invalid_quality": 28281,
+    "zero_units": 897994,
+    "positive_units_missing_price": 152,
+    "raw_units": 63885178.0,
+    "selected_rows": 1847017,
+    "selected_units": 63885178.0
+  },
+  "source_audit_sha": {
+    "source": "sha",
+    "rows": 15260591,
+    "unmatched_metadata": 276044,
+    "invalid_quality": 63660,
+    "zero_units": 10582516,
+    "positive_units_missing_price": 1285,
+    "raw_units": 10311901.0,
+    "selected_rows": 3651394,
+    "selected_units": 3031140.0
+  },
+  "source_audit_soa": {
+    "source": "soa",
+    "rows": 3310695,
+    "unmatched_metadata": 0,
+    "invalid_quality": 10560,
+    "zero_units": 1475358,
+    "positive_units_missing_price": 141,
+    "raw_units": 13407384.0,
+    "selected_rows": 2177722,
+    "selected_units": 10592375.0
+  },
+  "source_audit_tpa": {
+    "source": "tpa",
+    "rows": 6310896,
+    "unmatched_metadata": 0,
+    "invalid_quality": 108554,
+    "zero_units": 3306999,
+    "positive_units_missing_price": 505,
+    "raw_units": 14297231.0,
+    "selected_rows": 6310896,
+    "selected_units": 14297231.0
+  },
+  "source_audit_tti": {
+    "source": "tti",
+    "rows": 1627284,
+    "unmatched_metadata": 0,
+    "invalid_quality": 26886,
+    "zero_units": 468115,
+    "positive_units_missing_price": 153,
+    "raw_units": 87601715.0,
+    "selected_rows": 1571829,
+    "selected_units": 87186313.0
+  }
+}

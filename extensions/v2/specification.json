@@ -1,0 +1,51 @@
+{
+  "status": "extension_protocol",
+  "date_jst": "2026-12-04",
+  "candidates": [
+    "lnd",
+    "tti",
+    "did",
+    "fsf",
+    "ptw",
+    "sha",
+    "tpa",
+    "bar",
+    "body"
+  ],
+  "main": {
+    "discount_threshold": 0.1,
+    "reference_weeks": 13,
+    "reference_quantile": 0.9,
+    "reference_minimum": 10,
+    "pre_weeks": 4,
+    "post_weeks": 8,
+    "sale_duration_max": 4,
+    "min_events": 100,
+    "min_upcs": 30,
+    "min_stores": 20
+  },
+  "robustness": [
+    "threshold05",
+    "threshold20",
+    "reference_max",
+    "reference26",
+    "repeated_sales",
+    "horizon4",
+    "placebo",
+    "zero_preserving",
+    "prevolume5",
+    "prevolume99",
+    "one_week_sales",
+    "equal_upc",
+    "no_coupon_tag",
+    "leave_one_upc_out",
+    "store_cluster",
+    "calendar_block_cluster"
+  ],
+  "primary_test_family": "Units S, P8 and C8 across all main-eligible types; Holm correction",
+  "household_primary_family": "Same-household-product quantity and household category restricted wait56; Holm correction as conservative exploratory control",
+  "household_scope_note": "Paper towels & holders cannot be separated with available product attributes; label explicitly and exclude from cross-source confirmation claims",
+  "optional": "12-week horizon, discount subgroups and category-total diagnostic only after all core analyses; never choose based on significance",
+  "seed": 20261204,
+  "implementation": "Documented protocol; executable parameters and variants are defined in engine.py, prepare.py and robustness.py."
+}

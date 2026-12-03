@@ -1,3 +1,11 @@
+## Expanded study inputs
+
+The current entry point is `python run_extension.py --download`. It verifies both `data/source_manifest.json` (original sources) and `extensions/v2/source_manifest.json` (six additional movement files and metadata). Downloads are fixed by URL and SHA-256; a mismatch stops execution rather than silently accepting revised data. Each analyst obtains the data directly from the provider. The source terms and acknowledgment below continue to apply.
+
+Added Dominick’s files: dish detergent (`did`), fabric softeners (`fsf`), paper towels (`ptw`), shampoos (`sha`), toothpastes (`tpa`), and soaps (`soa`). The last file is divided into bar soap and name-confirmed body wash. File labels are broader than analytical types. Raw classification crosswalks and matched event records remain private under ignored data directories; only code rules and aggregate coverage are distributed.
+
+The following section describes the original input set; expanded downloads are additional.
+
 # Data provenance, acquisition and use
 
 Sources were accessed on **2026-12-04**. Exact URLs and checksums are in `source_manifest.json`. Source downloads and all record-level intermediates live in ignored directories; no raw or processed individual/store-product records are distributed.
@@ -12,7 +20,7 @@ The provider restricts use to academic research and requires acknowledgment of t
 
 [Package site](https://bradleyboehmke.github.io/completejourney/), [user guide](https://bradleyboehmke.github.io/completejourney/articles/completejourney.html), [preparation code](https://github.com/bradleyboehmke/completejourney/blob/5b5d06192b9856edd04e4d405787af2f2e4a1fef/data-raw/prep-data.R), [original provider](https://www.dunnhumby.com/source-files/).
 
-The official dunnhumby download requires a name, email, country, intended use and agreement to its terms. No form was submitted or agreement accepted on the user's behalf. The authorized fallback package download was used instead, without registration. Package version 1.1.1 declares CC0; this does not establish the provenance or rights of every original upstream file. We conservatively exclude all source data and keyed derivatives.
+The official dunnhumby download requires a name, email, country, intended use and agreement to its terms. Data were acquired through the package distribution without registration; the original provider's registration form was not used. Package version 1.1.1 declares CC0; this does not establish the provenance or rights of every original upstream file. We conservatively exclude all source data and keyed derivatives.
 
 The package selects original days 285–649 and assigns 2017 dates, changes discount signs, maps some positive original retail adjustments to zero, removes a Christmas-day record and modifies timestamps/product metadata. It is a processed shopping representation; source language does not warrant calling it untouched real 2017 transactions. The two-year original and one-year package are not interchangeable and were not combined.
 

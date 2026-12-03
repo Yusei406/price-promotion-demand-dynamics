@@ -1,0 +1,17 @@
+{
+  "core_specifications": 81,
+  "main_categories": [
+    "lnd",
+    "tti",
+    "did",
+    "fsf",
+    "ptw",
+    "tpa",
+    "bar"
+  ],
+  "cumulative_identities": 522,
+  "primary_tests": 21,
+  "household_tests": 18,
+  "recomputed_categories": 9,
+  "optional_12week_not_run": true
+}
