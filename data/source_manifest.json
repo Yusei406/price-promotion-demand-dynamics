@@ -1,0 +1,81 @@
+{
+  "retrieved_at": "2026-12-04",
+  "package_version": "1.1.1",
+  "source_commit": "5b5d06192b9856edd04e4d405787af2f2e4a1fef",
+  "source": "completejourney package GitHub repository",
+  "data_characterization": "Processed representation of retailer shopping transactions; original dates reindexed, provenance not independently guaranteed.",
+  "license_declared_by_package": "CC0",
+  "files": [
+    {
+      "filename": "transactions.rds",
+      "url": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/5b5d06192b9856edd04e4d405787af2f2e4a1fef/data/transactions.rds",
+      "sha256": "1fa0700033f1e5d9bb6b09e2be063d8d68474d346e95c50f2833e09d083e0007",
+      "bytes": 12775661,
+      "rows": 1469307
+    },
+    {
+      "filename": "promotions.rds",
+      "url": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/5b5d06192b9856edd04e4d405787af2f2e4a1fef/data/promotions.rds",
+      "sha256": "15a729fdad31b10d3afedb058da31bcd6e9e68cb0207a43b3121264cd80198ba",
+      "bytes": 24976951,
+      "rows": 20940529
+    },
+    {
+      "filename": "products.rda",
+      "url": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/5b5d06192b9856edd04e4d405787af2f2e4a1fef/data/products.rda",
+      "sha256": "a80c6df33623b4af296ae9f317a6647e369db7e8ce7e7baed0e1bf44b9d979e5",
+      "bytes": 869019,
+      "rows": 92331
+    },
+    {
+      "filename": "prep-data.R",
+      "url": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/5b5d06192b9856edd04e4d405787af2f2e4a1fef/data-raw/prep-data.R",
+      "sha256": "24f8ba51619fa50754c5aa1c9aa23ef733a2d79c0ce97d0f6e3032bcfe73224e",
+      "bytes": 16562
+    },
+    {
+      "filename": "utils.R",
+      "url": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/5b5d06192b9856edd04e4d405787af2f2e4a1fef/R/utils.R",
+      "sha256": "19f48a98dcecceccec433a11806d03dbd24aa0e657a4be1e47aca9a061f89eb2",
+      "bytes": 2695
+    },
+    {
+      "filename": "DESCRIPTION",
+      "url": "https://raw.githubusercontent.com/bradleyboehmke/completejourney/5b5d06192b9856edd04e4d405787af2f2e4a1fef/DESCRIPTION",
+      "sha256": "99cd6f9e8391b50b26f4d07d0ae81f1cfae32fe875a79c0d5425e68df3855073",
+      "bytes": 993
+    },
+    {
+      "filename": "dominicks/wlnd.zip",
+      "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/movement_csv-files/wlnd.zip",
+      "sha256": "b67558b8eb1182005ced0263540c26e5a332b958d80a137c7fd1b84f6722d2be",
+      "bytes": 33476290
+    },
+    {
+      "filename": "dominicks/upclnd.csv",
+      "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/upc_csv-files/upclnd.csv",
+      "sha256": "efe737bfad33e5663c2e1c8ee782ed36eba81a3feaad7dde1357674ecea1469c",
+      "bytes": 29911
+    },
+    {
+      "filename": "dominicks/wtti.zip",
+      "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/movement_csv-files/wtti.zip",
+      "sha256": "6dd3b03925a2ee3e3e1831da127a0240ee0e00ecb0f118e2578d2f629d2c0b95",
+      "bytes": 11402552
+    },
+    {
+      "filename": "dominicks/upctti.csv",
+      "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/upc_csv-files/upctti.csv",
+      "sha256": "944a03a81ee106f89f11f272bf05e78393a1cc294ea28918db53c0f7f1d31e43",
+      "bytes": 6715
+    },
+    {
+      "filename": "dominicks/dominicks-manual-and-codebook_kiltscenter.pdf",
+      "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/dominicks-manual-and-codebook_kiltscenter.pdf",
+      "sha256": "d8dc133bfe402a213bd0aebf0fe4511e938634b3e954a5057692b34735d25700",
+      "bytes": 10182109
+    }
+  ],
+  "dominicks_source": "James M. Kilts Center, University of Chicago Booth School of Business",
+  "dominicks_use": "Academic research only; acknowledge Kilts Center; raw files not redistributed."
+}

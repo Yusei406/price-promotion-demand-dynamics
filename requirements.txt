@@ -1,0 +1,10 @@
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.17.0
+pyarrow==26.0.1
+duckdb==2.0.1
+pyreadr==0.5.9
+matplotlib==3.10.8
+linearmodels==7.1
+pytest==9.0.2
+PyYAML==6.0.3

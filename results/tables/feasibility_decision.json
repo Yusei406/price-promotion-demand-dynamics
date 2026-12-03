@@ -1,0 +1,9 @@
+{
+  "status": "STOP_RQ1",
+  "min_events": 30,
+  "min_stores": 10,
+  "min_products": 5,
+  "categories_passing": [],
+  "main_isolated_runs": 2,
+  "note": "Counts are events, not independent randomized assignments. No effect size has been estimated."
+}

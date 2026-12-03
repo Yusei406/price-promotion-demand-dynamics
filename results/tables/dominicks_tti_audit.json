@@ -1,0 +1,44 @@
+{
+  "rows": 1627284.0,
+  "stores": 93.0,
+  "products": 128.0,
+  "first_week": 1.0,
+  "last_week": 399.0,
+  "raw_units": 87601715.0,
+  "invalid_quality": 26886.0,
+  "missing_or_nonpositive_price": 468268.0,
+  "zero_units": 468115.0,
+  "zero_units_with_positive_price": 0.0,
+  "positive_units_missing_price": 153.0,
+  "invalid_quantity": 0.0,
+  "usable_current_prices": 1149973,
+  "usable_discount_rows": 939047,
+  "lookback_weeks": 13,
+  "minimum_reference_observations": 10,
+  "reference_quantile": 0.9,
+  "sale_codes": [
+    {
+      "code": "blank",
+      "n": 1396457
+    },
+    {
+      "code": "B",
+      "n": 173190
+    },
+    {
+      "code": "S",
+      "n": 57224
+    },
+    {
+      "code": "C",
+      "n": 243
+    },
+    {
+      "code": "G",
+      "n": 170
+    }
+  ],
+  "upc_metadata_rows": 128,
+  "duplicate_metadata_upcs": 0,
+  "unmatched_metadata_rows": 0
+}

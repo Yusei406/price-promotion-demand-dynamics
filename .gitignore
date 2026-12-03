@@ -1,0 +1,10 @@
+# Licensed source files and individual-level or keyed intermediate records
+/data/raw/
+/data/processed/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.env
+.DS_Store

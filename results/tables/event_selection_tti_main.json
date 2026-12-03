@@ -1,0 +1,8 @@
+{
+  "bounded_runs": 53968,
+  "length_and_calendar": 50464,
+  "price_window": 34671,
+  "isolated_window": 8808,
+  "pre_history": 8769,
+  "matched_events": 3200
+}

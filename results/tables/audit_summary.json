@@ -1,0 +1,75 @@
+{
+  "transactions": 1469307,
+  "transactions_nulls": {
+    "household_id": 0,
+    "store_id": 0,
+    "basket_id": 0,
+    "product_id": 0,
+    "quantity": 0,
+    "sales_value": 0,
+    "retail_disc": 0,
+    "coupon_disc": 0,
+    "coupon_match_disc": 0,
+    "week": 0,
+    "transaction_timestamp": 0
+  },
+  "products": 92331,
+  "products_nulls": {
+    "product_id": 0,
+    "manufacturer_id": 0,
+    "department": 0,
+    "brand": 0,
+    "product_category": 540,
+    "product_type": 528,
+    "package_size": 30586
+  },
+  "promotions": 20940529,
+  "promotions_nulls": {
+    "product_id": 0,
+    "store_id": 0,
+    "display_location": 0,
+    "mailer_location": 0,
+    "week": 0
+  },
+  "transaction_counts": {
+    "households": 2469,
+    "stores": 457,
+    "products": 68509,
+    "baskets": 155848,
+    "start": "2017-01-01 11:53:26",
+    "finish": "2018-01-01 04:01:20",
+    "first_week": 1,
+    "last_week": 53,
+    "quantity": 152923108.0,
+    "revenue": 4596039.580028254,
+    "nonpositive_quantity": 8869,
+    "nonpositive_sales": 11226,
+    "negative_discounts": 0,
+    "negative_customer_payment": 3507
+  },
+  "transactions_extra_key_rows": 0,
+  "products_extra_key_rows": 0,
+  "promotions_extra_key_rows": 12785,
+  "exact_duplicate_transactions": 0,
+  "unmatched_product_rows": 4836,
+  "category_count": 303,
+  "candidate_price_cells": 152231,
+  "candidate_price_cells_one_household_share": 0.9047303111718376,
+  "promotions_zero_zero_rows": 0,
+  "promotions_price_cell_match_share": 0.2604003126826993,
+  "promotion_key_join_rows": 152231,
+  "promotions_exact_duplicate_rows": 0,
+  "local_date_range": [
+    "2017-01-01",
+    "2017-12-31"
+  ],
+  "utc_timestamp_warning": "pyreadr decodes POSIXct into naive UTC; convert to America/New_York before deriving dates. These calendar dates were assigned upstream, not historical dates.",
+  "product_join_conserves_rows_quantity_revenue": true,
+  "quantity_percentiles": [
+    1.0,
+    12.0,
+    17147.939999999013,
+    89638.0
+  ],
+  "price_identity_max_abs_error": 1.4210854715202004e-14
+}

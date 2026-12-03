@@ -1,0 +1,22 @@
+[
+  {
+    "category": "lnd",
+    "purchase_lines": 5041,
+    "households": 1318,
+    "category_days": 4827,
+    "eligible_56day_starts": 4106,
+    "excluded_late_starts": 721,
+    "eligible_without_next_within56": 1877,
+    "administrative_end": "2017-12-31"
+  },
+  {
+    "category": "tti",
+    "purchase_lines": 8003,
+    "households": 1540,
+    "category_days": 7704,
+    "eligible_56day_starts": 6501,
+    "excluded_late_starts": 1203,
+    "eligible_without_next_within56": 2124,
+    "administrative_end": "2017-12-31"
+  }
+]
