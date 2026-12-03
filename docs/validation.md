@@ -36,4 +36,4 @@ No claim is made that pretrend/placebo checks remove promotion endogeneity. No o
 
 ## Release scope
 
-Source data and record-level intermediates remain excluded in either visibility state. The MIT license applies to original code; source-specific academic-use conditions and acknowledgments remain applicable.
+Public distribution is limited to original code, documentation and aggregate results; source data and record-level intermediates remain excluded. The MIT license applies to original code; source-specific academic-use conditions and acknowledgments remain applicable.
